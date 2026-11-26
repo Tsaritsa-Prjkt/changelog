@@ -1,3 +1,9 @@
+# Changelog 27/11/2026
+- revert: sepolicy: Fix SoundTrigger debug property typo
+- dolby: Polish Material 3 Expressive UI redesign
+- dolby: Dropped DolbyFrameworksResCommon overlay
+- Sync latest kernel qcom-sm8250
+
 # Changelog 19/11/2026
 - dolby: Replace home waveform with a theme-aware animated orbit
 - sepolicy: Move vendor_sysfs_palm_sensor definition to file.te

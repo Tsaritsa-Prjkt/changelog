@@ -1,3 +1,31 @@
+# Changelog 04/12/2026
+- GameBar: Initialize hardware configuration at app startup
+- GameBar: Update version to 16.0.0
+- dolby: Announce QS tile state to screen readers
+- dolby: Recover from rejected parameters when applying saved state
+- dolby: app: fix 15-band presets and preset import/export
+- dolby: app: fix AutoEQ frequency parsing and cache handling
+- dolby: app: fix per-device audio state saving on route change
+- dolby: app: match EQ band frequencies to dax-default.xml
+- dolby: app: Read profile parameters from the saved prefs
+- dolby: Avoid resetting settings during playback
+- dolby: Dropped DolbyFrameworksResCommon overlay
+- Import Displayfeature related display calibration configs
+- Move citsensorservice to background cpuset
+- Add wakelock to citsensor service group
+- sepolicy: Address and label missing Citsensorservice denials
+- Add xiaomi cit sensor service
+- Patch displayfeature.default.so to use libstagefright_foundation
+- sepolicy: Label the display feature mipi register node
+- overlay: Switch to stock color mode properties
+- parts: Fix color mode switching and 3D LUT injection
+- parts: Adapt ColorService for mi kona
+- Introduce displayfeature color service and use MIUI color modes
+- overlay: Make WiFi Calling preference editable globally
+- overlay: Disable global mode and CDMA choices
+- overlay: Allow VoLTE and VoWiFi/WFC by default
+- overlay: Enable IMS feature flags for supported carriers
+
 # Changelog 27/11/2026
 - revert: sepolicy: Fix SoundTrigger debug property typo
 - dolby: Polish Material 3 Expressive UI redesign

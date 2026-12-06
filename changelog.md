@@ -1,3 +1,10 @@
+# Changelog 06/12/2026
+- alioth-miuicamera: Bypass EIS for alioth front normal video and add gralloc
+- alioth-miuicamera: Import some blobs from V816.0.5.0.TKHMIXM
+- alioth: Ship camera config in tree
+- Revert "alioth: camera: Use randomly generated config"
+- alioth: Patch audio blobs to depend on libtinyxml2-v34.so
+
 # Changelog 04/12/2026
 - GameBar: Initialize hardware configuration at app startup
 - GameBar: Update version to 16.0.0
